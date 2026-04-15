@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>card ucapan</title>
+    <!---link tailwid css-->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!---link animasi css-->
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+
+    <!---link google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mountains+of+Christmas:wght@400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mountains+of+Christmas:wght@400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        *{
+            font-family: "Montserrat", sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+            background: rgb(202, 11, 116);
+        }
+        .container{
+            width: 300px;
+            height: 300px;
+            overflow: hidden;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .satu{
+            height: 400px;
+            width: 300px;
+            position: absolute;
+            background: rgb(151, 1, 151);
+            border: 1px solid white;
+            border-radius: 15px;
+            box-sizing: border-box;
+        }
+        .dua{
+            height: 400px;
+            width: 300px;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            background-color: rgb(151, 1, 151);
+            border: 1px solid white;
+            border-radius: 15px;
+            box-sizing: border-box;
+        }
+        .tiga{
+            position: absolute;
+            height: 400px;
+            width: 300px;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            background-color: rgb(151, 1, 151);
+            border: 1px solid white;
+            border-radius: 15px;
+            box-sizing: border-box;
+        }
+        .empat{
+            position: absolute;
+            height: 400px;
+            width: 300px;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            background-color: rgb(151, 1, 151);
+            border: 1px solid white;
+            border-radius: 15px;
+            box-sizing: border-box;
+        }
+        .lima{
+            position: absolute;
+            height: 400px;
+            width: 300px;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            background-color: rgb(151, 1, 151);
+            border: 1px solid white;
+            border-radius: 15px;
+            box-sizing: border-box;
+        }
+        .cardList .cardItem{
+            overflow: hidden;
+            color: #fff;
+            user-select: none;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .cardItem .userImage{
+            width: 200px;
+            height: 200px;
+            border: 2px solid rgb(192, 240, 19);
+            border-radius: 50%;
+        }
+        .cardItem .userName{
+            padding-top: 10px;
+        }
+        .cardItem .ucapan{
+            padding: 15px;
+        }
+        #tombolTiga{
+            margin-top: 15px;
+        }
+        #tombolEmpat{
+            margin-top: 15px;
+        }
+        #tombolLima{
+            margin-top: 15px;
+        }
+        #tombolDua{
+            margin-top: 15px;
+        }
+        #tombolSatu{
+            margin-top: 15px;
+        }
+        .cardItem .tombol{
+            font-size: 15px;
+            padding: 0px 30px ;
+            background: #fff;
+            cursor: pointer;
+            color: #030728;
+            border-radius: 30px;
+            border: 1px solid transparent;
+            font-weight: 700;
+            transition: 0.2s ease;
+        }
+        .cardItem .tombol:hover{
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid #fff;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+                              <!--gambar ke lima yang muncul---->
+     <div class="satu">
+        <div class="cardList">
+            <div class="cardItem">
+                <img src="https://gifdb.com/images/high/mochi-mochi-peach-cat-gif-file-2449kb-q7dy9t0wa7xb6oar.gif" alt="" class="userImage">
+                <h4 class="userName">Ngereog</h1>
+                <p class="ucapan">sampe gigit bantal</p>
+                <button class="tombol" id="tombolSatu">klik</button>
+            </div>
+        </div>
+     </div>
+                          <!--gambar ke empat yang muncul---->
+     <div class="dua">
+        <div class="cardList">
+            <div class="cardItem">
+                <img src="https://i.pinimg.com/originals/d4/24/84/d424842c4be2dfec4db08e4342909a2b.gif" alt="" class="userImage">
+                <h2 class="userName">Pindah Tempat</h2>
+                <p class="ucapan">mulai nangis kejer..</p>
+                <button class="tombol" id="tombolDua">klik</button>
+            </div>
+        </div>
+     </div>
+                   <!--gambar ketiga yang muncul---->
+     <div class="tiga">
+        <div class="cardList">
+            <div class="cardItem">
+                <img src="https://i.pinimg.com/originals/88/6a/79/886a79f2abed7e2d68e88ac44a2dfdba.gif" alt="" class="userImage">
+                <h2 class="userName animate__animated animate__fadeInDown">Kenapa Tiba-tiba</h2>
+                <p class="ucapan animate__animated animate__fadeInDown">jadi seperti ini...</p>
+                <button class="tombol" id="tombolTiga">klik</button>
+            </div>
+        </div>
+     </div>
+                         <!--gambar kedua yang muncul---->
+     <div class="empat">
+        <div class="cardList">
+            <div class="cardItem">
+                <img src="https://i.pinimg.com/originals/e1/64/7b/e1647b7fd330918520b12076a8a2dfcd.gif" alt="" class="userImage">
+                <h2 class="userName animate__animated animate__fadeInDown animate__infinite animate__slow 2s">Dipojokan</h2>
+                <p class="ucapan">nangis sendiri</p>
+                <button class="tombol" id="tombolEmpat">klik</button>
+            </div>
+        </div>
+     </div>
+                        <!--gambar prtama yang muncul---->
+     <div class="lima">
+        <div class="cardList">
+            <div class="cardItem">
+                <img src="https://i.pinimg.com/originals/3b/c4/6e/3bc46e8c8dfd0b62345e0a5ac4b41270.gif" alt="" class="userImage">
+                <h2 class="userName animate__animated animate__fadeInDown"><q>to my...</q></h2>
+                <p class="ucapan animate__animated animate__fadeInDown">suka sedih tiba-tiba</p>
+                <button class="tombol" id="tombolLima">klik</button>
+            </div>
+        </div>
+     </div>
+
+    </div>
+    <script>
+
+
+                //tombol petama
+        let btnLima = document.getElementById("tombolLima");
+        let cardLima = document.querySelector(".lima");
+        function hilangSatu(){
+            cardLima.style.display = "none";
+        }
+        tombolLima.addEventListener("click", hilangSatu);
+            
+             //tombol ke dua
+        let btnEmpat = document.getElementById("tombolEmpat");
+        let cardEmpat = document.querySelector(".empat");
+        function hilangEmpat(){
+            cardEmpat.style.display = "none";
+        }
+        tombolEmpat.addEventListener("click", hilangEmpat);
+
+
+                 //tombol ke tiga
+
+        let btnTiga = document.getElementById("tombolTiga");
+        let cardTiga = document.querySelector(".tiga");
+        function hilangTiga (){
+            cardTiga.style.display = "none";
+        }
+        tombolTiga.addEventListener("click", hilangTiga);
+
+
+               //tombol ke empat
+        let btnDua = document.getElementById("tombolDua");
+        let cardDua = document.querySelector(".dua");
+        function hilangDua(){
+            cardDua.style.display = "none";
+        }
+        tombolDua.addEventListener("click", hilangDua);
+
+             //tombol lima
+        let tombolSatu = document.getElementById("tombolSatu");
+        let kotakSatu = document.querySelector (".satu");
+        function cardSatu (){
+            kotakSatu.style.display= "none";
+            cardLima.style.display = "block";
+            cardEmpat.style.display = "block";
+            cardTiga.style.display = "block";
+            cardDua.style.display = "block";
+            kotakSatu.style.display = "block";
+        }
+        tombolSatu.addEventListener("click", cardSatu);
+
+    </script>
+</body>
+</html>
